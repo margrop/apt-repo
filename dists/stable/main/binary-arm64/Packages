@@ -1,0 +1,20 @@
+Package: quota2api
+Version: 1.6.2
+Architecture: arm64
+Maintainer: Quota2API Team <support@quota2api.com>
+Installed-Size: 298483
+Depends: libgtk-3-0, libnotify4, libnss3, libxss1, libxtst6, xdg-utils, libatspi2.0-0, libuuid1, libsecret-1-0
+Recommends: libappindicator3-1
+Filename: pool/main/arm64/quota2api_1.6.2_arm64.deb
+Size: 76263482
+MD5sum: a4d9fa551c44221f0b3351651498c1b4
+SHA1: 897e6437d05f99ea95b7b21109b8bc80a849ecde
+SHA256: 754c4d2fa35242779ffc609cf2b72695ca5136c72b9d2e3cb1a3f7761dd6046f
+Section: default
+Priority: optional
+Homepage: https://github.com/margrop/Quota2API
+Description:
+  Quota2API 管理器 - 统一管理多个 AI 服务提供商，提供 OpenAI 兼容 API 接口
+License: GPL-3.0
+Vendor: Quota2API Team <support@quota2api.com>
+

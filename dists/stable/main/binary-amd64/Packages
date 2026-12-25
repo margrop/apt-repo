@@ -1,15 +1,15 @@
 Package: quota2api
-Version: 1.7.0~beta.2
+Version: 1.6.2
 Architecture: amd64
 Maintainer: Quota2API Team <support@quota2api.com>
-Installed-Size: 283479
+Installed-Size: 283741
 Depends: libgtk-3-0, libnotify4, libnss3, libxss1, libxtst6, xdg-utils, libatspi2.0-0, libuuid1, libsecret-1-0
 Recommends: libappindicator3-1
-Filename: pool/main/amd64/quota2api_1.7.0~beta.2_amd64.deb
-Size: 77237338
-MD5sum: 874c8165cb52e2232f9a7a0dcb2e4c90
-SHA1: 9efd753cd993919f39907ad0bc837039622891ad
-SHA256: a9f3c738e5d4041b6d062ed5c7c3daa54c5e4f94525b5b173373b5a07e3d70c3
+Filename: pool/main/amd64/quota2api_1.6.2_amd64.deb
+Size: 77509818
+MD5sum: aed09c739890fa627f2227afb3bf2650
+SHA1: a2daf0a33d1925634f39d0234ddb871fd878292c
+SHA256: ca993e64d4824b0f1abf6747f118213b8b7738673407cddf704449a22522d9f0
 Section: default
 Priority: optional
 Homepage: https://github.com/margrop/Quota2API
