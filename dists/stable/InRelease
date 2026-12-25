@@ -1,0 +1,43 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA256
+
+Architectures: amd64
+Codename: stable
+Components: main
+Date: Fri, 25 Dec 2026 21:20:22 +0000
+Description: Official APT repository for Quota2API
+Label: Quota2API APT Repository
+Origin: Quota2API
+Suite: stable
+MD5Sum:
+ cf8b930ba6cbb6c89b2f37c3d2b6fcf1              208 Release
+ bdfc3254b8d52f310821a19406219c17              769 main/binary-amd64/Packages
+ 7840bea6e6eaacc2153d90f85b9628fd              567 main/binary-amd64/Packages.gz
+SHA1:
+ 6ba7970c78657ec7722f2b818b11ec0e0a410169              208 Release
+ 8a5d93465d2c87f43cb6f992fda4c2f1c7707591              769 main/binary-amd64/Packages
+ a74b84085312014a139f3b69d3240cac9d22bf5d              567 main/binary-amd64/Packages.gz
+SHA256:
+ 59a55a6d68ffc7aa114b61dbfcd480a75bddcbc1da889fb9cfe6512d7badbfb6              208 Release
+ 5c8da75afb15f02608f58b31f5fc0a8e80baceaa296a2365922d4b12e8e94dd1              769 main/binary-amd64/Packages
+ bf5f6429fba1cd0b28aecadc9eefe2d2dcc532fcac1c77e33188e44d4e56672f              567 main/binary-amd64/Packages.gz
+SHA512:
+ 44fe39c45a18fca5d0fd15b72028f85598503d737a84e1e757fab33e660617ec66ed50a7f5f415a89368fa4b5ea68b93046a9e4ad5f764c37995725f0089d397              208 Release
+ 48a4b38792f96b674ff309013331a8106d7c850e681ba856df270769f7a4cc7d111d8941e06e05ae378fc7d7f8c7299e86ad501e11b0528957df929bca33e9af              769 main/binary-amd64/Packages
+ 5905aeaf78b9b8210690c66705646d5bc26bd289093f7e58a34ac633bb5f33d4aaaf5ddfbc4976057ffdaa9f898eaa1a1826bb12c9bf2064042396a17d8f40bf              567 main/binary-amd64/Packages.gz
+-----BEGIN PGP SIGNATURE-----
+
+iQIzBAEBCAAdFiEEMh9pWDjH4VjbbSB+MxZLPCRBYVkFAmsu3hcACgkQMxZLPCRB
+YVk7ZA/8CwWvPerpZRkvDMQmp+dvBfrAhQb/uZFGrV4V7cE2G29AbCCN260vZA+n
+ZIX46ua7KT5UNpEdM+6+blxbUW7ziQVoDQVweqmBBjx3wBecPQH4XxPFbmypnTuJ
+VLxU6VWixXz0Zy9lKAIBQLBxIfwYi7JYJGg+yAox3OZuxgY4bDrS0fp8APSawerr
++ql5n0Qy0Tu+qq1NPaDFKhqCsAOGAklvP0RGVKG2qVKAzEQYwoPU0bi1QWWh2W7j
+b8sQTST6tDO2Bdaa1K3YFv8rLCqHFFLCWfkghkynr/uCazIEqSG+MWqC2NF1rMDI
+7Q6VGoPaA+FJ6q+eqp35NIwpYgFUL3GQEV5UVwCf4enx48fCWqIOPAa65b1tXA0s
+E3vf5r5gtp7mLMJ0CJJtw8h+uJ17tpEVk6xWFV3p5X5WtdG/Zby6LXObL1cad9zE
+CHZisf3Zyodd/KGYPhkwbJUGLEcpRe14z74rMm1pZOeV2xwrE6dN7K46LptyJFPc
+kyh1VvTMbRYLw0/CYrCUkRWtYKUGFR4rBNRdHzsAcfQqHsC9UL6eb+zCTqo9tmuw
+jIEyw8idThysZJuZYLXEXSzFIbHvkwBmZaShZ3kvMHnEVLTQOcA0/TyObd0wwT3d
+HB2P6cqvoCTgySMEEWokDwAzhgPVNfOeD+blgxG2wPl9ZbyUzIs=
+=7Xz8
+-----END PGP SIGNATURE-----
